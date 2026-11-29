@@ -1,6 +1,6 @@
 # HR Lakehouse: PostgreSQL, Trino, Iceberg, MinIO, Nessie и dbt
 
-Учебный локальный проект HR Lakehouse. Исходные данные находятся в PostgreSQL, Trino читает источник и выполняет SQL, Iceberg хранит таблицы слоёв Bronze/Silver/Gold в MinIO, Nessie выступает каталогом Iceberg, dbt управляет SQL-моделями и тестами.
+Упрощённая реализация HR Lakehouse, демонстрирующая подход к построению корпоративной платформы данных. Исходные данные находятся в PostgreSQL, Trino используется для чтения источников и выполнения SQL-преобразований, Apache Iceberg обеспечивает хранение таблиц слоёв Bronze/Silver/Gold в MinIO, Nessie выступает каталогом Iceberg, а dbt управляет SQL-моделями и тестами качества данных.
 
 ## Состав проекта
 
